@@ -1,5 +1,12 @@
 [
   {
+    "name": "sawirstudio/laravel-starter-kit",
+    "url": "https://github.com/sawirstudio/laravel-starter-kit",
+    "pushed_at": "2026-12-29T14:02:35Z",
+    "stars": 0,
+    "desc": "Sawir Studio's Laravel starter kit with strict typing, 100% test coverage, Pint, Rector, and PHPStan preconfigured."
+  },
+  {
     "name": "sawirstudio/lazysvn",
     "url": "https://github.com/sawirstudio/lazysvn",
     "pushed_at": "2026-11-06T11:02:56Z",
@@ -19,13 +26,6 @@
     "pushed_at": "2026-11-06T11:02:24Z",
     "stars": 0,
     "desc": "Homebrew tap for lazysvn (casks are published automatically by GoReleaser)"
-  },
-  {
-    "name": "sawirstudio/laravel-starter-kit",
-    "url": "https://github.com/sawirstudio/laravel-starter-kit",
-    "pushed_at": "2026-09-15T09:42:18Z",
-    "stars": 0,
-    "desc": "Sawir Studio's Laravel starter kit with strict typing, 100% test coverage, Pint, Rector, and PHPStan preconfigured."
   },
   {
     "name": "sawirstudio/ember-prime-support",
